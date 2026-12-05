@@ -25,17 +25,35 @@ title: README
 
 ```text
 .
-├── README.md                 # 本说明文件（含复现步骤）
-├── .gitignore                # 忽略编译缓存与临时文件
-├── hardware/                 # 原理图、PCB 源文件、Gerber、BOM、结构 CAD
-├── software/                 # 单片机 / FPGA / 视觉脚本源码（不含编译产物）
-├── test_data/                # 原始测试表格、示波器波形截图、校准记录
+main/
+├── README.md                                   # 项目说明与复现步骤（必须）
+├── .gitignore                                  # 忽略编译产物与缓存（必须）
+├── hardware/                                   # 硬件设计文件
+│   ├── schematic/                              # 原理图
+│   ├── pcb/                                    # PCB 源文件
+│   ├── gerber/                                 # Gerber 生产文件
+│   ├── bom/                                    # BOM 物料清单
+│   └── cad/                                    # 结构 CAD 文件
+├── software/                                   # 源代码
+│   ├── stm32/                                  # STM32 固件源码
+│   ├── fpga/                                   # FPGA 源码（如使用）
+│   └── vision/                                 # 视觉脚本（OpenCV）
+├── test_data/                                  # 测试数据
+│   ├── tables/                                 # 原始测试表格
+│   ├── waveforms/                              # 示波器波形截图
+│   └── calibration/                            # 校准记录
 └── docs/
-    ├── design_report/        # 作品设计报告（必须同时包含 .pdf 与 .tex 及配图）
-    └── weekly_reports/       # 按成员分目录存放的个人周报
+    ├── design_report/                          # 设计报告
+    │   ├── 第三届E2杯_作品设计报告.tex          # LaTeX 源文件（必须）
+    │   ├── 第三届E2杯_作品设计报告.pdf          # 编译后的 PDF（必须）
+    │   └── figures/                            # 报告配图
+    └── weekly_reports/                         # 个人周报
         ├── 邹欣彦/
+        │   └── 第01周.md                        # 示例：按周命名
         ├── 陈悦聆/
+        │   └── 第01周.md
         └── 徐玉丹/
+            └── 第01周.md
 ```
 
 ## 环境依赖与复现说明

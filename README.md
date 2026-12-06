@@ -1,6 +1,3 @@
----
-title: README
----
 
 # 【从容应队】— 第三届 E² 杯参赛仓库
 
@@ -36,7 +33,6 @@ main/
 │   └── cad/                                    # 结构 CAD 文件
 ├── software/                                   # 源代码
 │   ├── stm32/                                  # STM32 固件源码
-│   ├── fpga/                                   # FPGA 源码（如使用）
 │   └── vision/                                 # 视觉脚本（OpenCV）
 ├── test_data/                                  # 测试数据
 │   ├── tables/                                 # 原始测试表格
